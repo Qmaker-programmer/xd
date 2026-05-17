@@ -1,0 +1,19 @@
+# Binarios compilados (según tu Makefile)
+bin/
+nsly
+xd-bin
+
+# Archivos objeto y temporales de Go
+*.o
+*.a
+*.so
+
+# Herramientas de desarrollo / Editores
+.apps/
+*~
+*.swp
+.DS_Store
+
+# Archivos de diagnóstico o pruebas
+*.test
+*.out
