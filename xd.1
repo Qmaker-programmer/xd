@@ -1,0 +1,31 @@
+.TH XD 1 "May 2026" "v0.0.1" "Manual de comandos de xd"
+.SH NOMBRE
+xd \- Herramienta de navegación y salto ultra rápido entre directorios por iniciales
+.SH SINOPSIS
+.B xd
+[\fIPATRÓN\fR]
+.SH DESCRIPCIÓN
+.B xd
+busca carpetas de forma recursiva basándose en las iniciales de los niveles de directorios anidados. Si encuentra múltiples resultados, despliega un menú interactivo.
+.SH PREFIJOS ESPECIALES
+.TP
+.B /
+Inicia la búsqueda desde la raíz del sistema operativo.
+.TP
+.B . o ~
+Inicia la búsqueda directamente desde la carpeta del usuario (HOME).
+.TP
+.B 0
+Inicia la búsqueda partiendo desde el directorio actual (CWD).
+.TP
+.B 1..9
+Sube la cantidad de niveles especificada en el árbol de directorios antes de iniciar la búsqueda con el patrón.
+.SH EJEMPLOS
+.TP
+Salto rápido al repositorio de gohuns dentro de Documentos desde el HOME:
+\fBxd Dg\fR
+.TP
+Subir un nivel y buscar una carpeta que empiece con la letra 'x':
+\fBxd 1x\fR
+.SH AUTOR
+Desarrollado por Qmaker (https://github.com/Qmaker-programmer).

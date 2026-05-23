@@ -1,19 +1,12 @@
-# Binarios compilados (según tu Makefile)
+# Binarios finales compilados
 bin/
-nsly
-xd-bin
 
-# Archivos objeto y temporales de Go
-*.o
-*.a
-*.so
+# Temporales de construcción de paquetes Debian
+debian_build_amd64/
+debian_build_arm64/
+debian_build/
+*.deb
 
-# Herramientas de desarrollo / Editores
-.apps/
-*~
-*.swp
+# Archivos del sistema u ocultos del editor
 .DS_Store
-
-# Archivos de diagnóstico o pruebas
-*.test
-*.out
+*.tmp
